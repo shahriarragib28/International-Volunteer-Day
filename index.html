@@ -88,5 +88,5 @@ if($('unit').value)text($('unit').value,540,1320,850,'500 17px "Hind Siliguri",s
 banner.onload=draw;draw();
 $('download').onclick=()=>{if(!$('name').value.trim()){alert('তোমার নাম লিখো।');$('name').focus();return}if(!photo){alert('তোমার ছবি যোগ করো।');return}const a=document.createElement('a');a.download='International-Volunteer-Day-2026-Photo-Card.png';a.href=c.toDataURL('image/png');a.click()};
 $('share').onclick=async()=>{if(!$('name').value.trim()||!photo){alert('শেয়ার করার আগে নাম ও ছবি যোগ করো।');return}c.toBlob(async blob=>{const file=new File([blob],'Volunteer-Photo-Card.png',{type:'image/png'});try{if(navigator.canShare&&navigator.canShare({files:[file]}))await navigator.share({files:[file],title:'International Volunteer Day 2026'});else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=file.name;a.click()}}catch(e){}},'image/png')};
-<h6>Creat By </h6><p class="muted">Md.Ragib Shahriar</p>
+<h6>Creat By </h6><p>Md.Ragib Shahriar</p>
 </script></body></html>
